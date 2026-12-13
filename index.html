@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Portfolio of Sri Surya Suhas Kodali — AI/ML student and software developer building machine learning and intelligent applications.">
+  <title>Sri Surya Suhas Kodali — AI/ML Developer</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1020;--panel:#111a2e;--panel2:#151f36;--text:#edf2ff;--muted:#a7b2ca;--line:#26334e;--accent:#8b9cff;--accent2:#66e0c2;--max:1080px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1c2850 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#0b1020df;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}
+    nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:750;letter-spacing:.02em}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:24px;color:var(--muted);font-size:.92rem}.navlinks a:hover,.textlink:hover{color:var(--accent2)}
+    .hero{padding:104px 0 86px;display:grid;grid-template-columns:1.45fr .75fr;gap:50px;align-items:center;min-height:560px}
+    .eyebrow{color:var(--accent2);font-size:.82rem;text-transform:uppercase;letter-spacing:.17em;font-weight:700}
+    h1{font-size:clamp(2.8rem,6vw,5rem);line-height:1.04;letter-spacing:-.055em;margin:18px 0}.gradient{background:linear-gradient(100deg,#fff 15%,#a9b6ff 58%,#6be5c8);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .intro{max-width:650px;color:var(--muted);font-size:1.12rem}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border-radius:10px;font-weight:700;border:1px solid var(--line);transition:.2s}.primary{background:var(--accent);border-color:var(--accent);color:#0b1020}.btn:hover{transform:translateY(-2px);border-color:var(--accent2)}
+    .hero-card{background:linear-gradient(145deg,#182442,#10182b);border:1px solid #ffffff18;border-radius:22px;padding:26px;box-shadow:0 24px 70px #0005}
+    .orb{width:74px;height:74px;border-radius:22px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#0b1020;font-size:1.5rem;font-weight:900;margin-bottom:22px}
+    .hero-card h2{font-size:1.05rem;margin:0 0 6px}.hero-card p{margin:0;color:var(--muted);font-size:.93rem}
+    .quick{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.quick div{padding:13px;background:#ffffff08;border:1px solid #ffffff0c;border-radius:12px}.quick strong{display:block;font-size:.9rem}.quick small{color:var(--muted)}
+    section{padding:70px 0;border-top:1px solid #ffffff10}.section-head{margin-bottom:28px}.section-head h2{font-size:2rem;letter-spacing:-.035em;margin:4px 0}.section-head p{color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:24px}.panel,.project,.skill-group{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}.panel p{color:var(--muted);margin:0}.education h3{margin:0 0 5px}.education p{margin:0;color:var(--muted)}
+    .tags{display:flex;flex-wrap:wrap;gap:9px}.tag{font-size:.88rem;color:#dce4ff;background:#1b2844;border:1px solid #334362;padding:7px 11px;border-radius:999px}
+    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill-group h3{font-size:1rem;margin:0 0 14px}.skill-group .tags{gap:7px}.skill-group .tag{font-size:.8rem;padding:5px 9px}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{display:flex;flex-direction:column;min-height:300px;background:linear-gradient(145deg,#131e34,#0f1729)}.project-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.project-index{color:var(--accent2);font-size:.8rem;font-weight:800;letter-spacing:.12em}.project h3{font-size:1.25rem;margin:18px 0 8px}.project p{color:var(--muted);margin:0 0 18px}.project .tags{margin-top:auto;padding-top:10px}.project-foot{display:flex;gap:18px;margin-top:20px;font-size:.9rem;color:var(--accent)}
+    .cert{display:flex;align-items:center;justify-content:space-between;gap:20px}.cert p{color:var(--muted);margin:4px 0 0}
+    .contact{display:flex;align-items:center;justify-content:space-between;gap:24px;background:linear-gradient(120deg,#182442,#102a32);border:1px solid #ffffff18;border-radius:18px;padding:30px}.contact h2{margin:0 0 6px;font-size:1.7rem}.contact p{color:var(--muted);margin:0}.contact a{white-space:nowrap}
+    footer{padding:28px 0;color:var(--muted);font-size:.88rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.navlinks{gap:12px;font-size:.8rem}.hero{grid-template-columns:1fr;padding:76px 0 58px;gap:30px}.hero-card{max-width:480px}.about-grid,.skills-grid,.projects{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column}section{padding:54px 0}}
+    @media(max-width:480px){.wrap{width:min(var(--max),calc(100% - 28px))}.navlinks a:nth-child(2),.navlinks a:nth-child(3){display:none}nav{height:60px}.hero{padding-top:60px}.quick{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+  <header><nav class="wrap" aria-label="Main navigation">
+    <a class="brand" href="#home">SS<span>.</span></a>
+    <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+  </nav></header>
+  <main>
+    <div class="wrap hero" id="home">
+      <div>
+        <div class="eyebrow">AI / ML · Software Development</div>
+        <h1><span class="gradient">Sri Surya Suhas</span><br>Kodali</h1>
+        <p class="intro">Computer Science student at Manipal Institute of Technology, interested in machine learning, intelligent applications, and building software that turns ideas into useful tools.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore projects ↗</a>
+          <a class="btn" href="https://github.com/srisu9" target="_blank" rel="noreferrer">GitHub profile ↗</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <div class="orb">AI</div>
+        <h2>Currently building and learning</h2>
+        <p>Machine learning systems, retrieval-augmented generation, and the software foundations behind reliable applications.</p>
+        <div class="quick">
+          <div><strong>Focus</strong><small>AI / ML</small></div>
+          <div><strong>Based in</strong><small>India</small></div>
+          <div><strong>Education</strong><small>B.Tech CSE</small></div>
+          <div><strong>Code</strong><small>Python · C++</small></div>
+        </div>
+      </aside>
+    </div>
+
+    <section id="about"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">A little about me</div><h2>About</h2><p>Curiosity-led engineering, with a focus on learning by building.</p></div>
+      <div class="about-grid">
+        <div class="panel"><p>I'm a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning. I enjoy understanding how models work, applying them to real-world datasets, and developing end-to-end applications around them. My recent work spans predictive analytics for Formula 1 and a research assistant for financial documents.</p></div>
+        <div class="panel education"><div class="eyebrow">Education</div><h3>Manipal Institute of Technology</h3><p>B.Tech — Computer Science and Engineering</p><p>Specialization: Artificial Intelligence &amp; Machine Learning</p><p>Manipal, India</p></div>
+      </div>
+    </div></section>
+
+    <section id="skills"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">What I work with</div><h2>Skills</h2><p>Tools and concepts used across coursework and projects.</p></div>
+      <div class="skills-grid">
+        <div class="skill-group"><h3>Languages</h3><div class="tags"><span class="tag">Python</span><span class="tag">C++</span><span class="tag">Java</span><span class="tag">SQL</span></div></div>
+        <div class="skill-group"><h3>Machine Learning &amp; Data</h3><div class="tags"><span class="tag">NumPy</span><span class="tag">Pandas</span><span class="tag">Scikit-learn</span><span class="tag">XGBoost</span><span class="tag">SHAP</span><span class="tag">Matplotlib</span></div></div>
+        <div class="skill-group"><h3>Application Development</h3><div class="tags"><span class="tag">FastAPI</span><span class="tag">Streamlit</span><span class="tag">Plotly</span><span class="tag">SQLite</span></div></div>
+        <div class="skill-group"><h3>LLM &amp; Retrieval</h3><div class="tags"><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">FAISS</span><span class="tag">BM25</span><span class="tag">Hugging Face</span></div></div>
+        <div class="skill-group"><h3>Core Concepts</h3><div class="tags"><span class="tag">Data Structures</span><span class="tag">OOP</span><span class="tag">Operating Systems</span><span class="tag">Computer Networks</span><span class="tag">DBMS</span></div></div>
+        <div class="skill-group"><h3>Tools</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Docker</span><span class="tag">Jupyter</span></div></div>
+      </div>
+    </div></section>
+
+    <section id="projects"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Selected work</div><h2>Projects</h2><p>A couple of applications exploring predictive ML and retrieval-augmented research.</p></div>
+      <div class="projects">
+        <article class="project">
+          <div class="project-top"><span class="project-index">01 / MACHINE LEARNING</span><span aria-hidden="true">↗</span></div>
+          <h3>F1 Analytics &amp; Predictor</h3>
+          <p>A Formula 1 analytics platform that predicts whether a driver will finish in the top 10. Combines historical race data, an XGBoost classifier, temporal walk-forward validation, and explainability with SHAP. Includes dashboards for grid prediction, driver comparison, historical replay, season projection, and model overview.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">XGBoost</span><span class="tag">Scikit-learn</span><span class="tag">FastF1</span><span class="tag">SHAP</span><span class="tag">Streamlit</span></div>
+          <div class="project-foot"><a class="textlink" href="https://github.com/srisu9/f1-analytics" target="_blank" rel="noreferrer">View source code ↗</a></div>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="project-index">02 / RAG &amp; AGENTIC AI</span><span aria-hidden="true">↗</span></div>
+          <h3>Finance Research Copilot</h3>
+          <p>A research assistant for financial documents. Uses retrieval-augmented generation to query PDF reports, extract structured metrics, compare documents, and explore sentiment. Built with vector and keyword retrieval, a LangGraph agent workflow, and an API-backed dashboard.</p>
+          <div class="tags"><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">FAISS</span><span class="tag">BM25</span><span class="tag">FastAPI</span><span class="tag">Streamlit</span></div>
+          <div class="project-foot"><a class="textlink" href="https://github.com/srisu9/finance_cp" target="_blank" rel="noreferrer">View source code ↗</a></div>
+        </article>
+      </div>
+    </div></section>
+
+    <section id="certifications"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Learning</div><h2>Certification</h2></div>
+      <div class="panel cert"><div><strong>Supervised Machine Learning: Regression and Classification</strong><p>Stanford University · Coursera · Instructor: Andrew Ng</p></div><span class="tag">Machine Learning</span></div>
+    </div></section>
+
+    <section id="contact"><div class="wrap">
+      <div class="contact"><div><div class="eyebrow">Get in touch</div><h2>Let's connect.</h2><p>Interested in my work or want to collaborate? Find me on GitHub.</p></div><a class="btn primary" href="https://github.com/srisu9" target="_blank" rel="noreferrer">Visit GitHub ↗</a></div>
+    </div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> Sri Surya Suhas Kodali</span><span>Designed and built with HTML &amp; CSS.</span></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
