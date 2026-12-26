@@ -4,115 +4,248 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1020">
-  <meta name="description" content="Portfolio of Sri Surya Suhas Kodali — AI/ML student and software developer building machine learning and intelligent applications.">
-  <title>Sri Surya Suhas Kodali — AI/ML Developer</title>
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Sri Surya Suhas Kodali is a Computer Science student at Manipal Institute of Technology focused on AI/ML, Python, backend engineering, and intelligent applications. Explore projects and get in touch.">
+  <meta name="keywords" content="Sri Surya Suhas Kodali, AI ML developer, software developer, Python developer, FastAPI, machine learning portfolio, Manipal Institute of Technology">
+  <meta name="author" content="Sri Surya Suhas Kodali">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://srisu9.github.io/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sri Surya Suhas Kodali">
+  <meta property="og:title" content="Sri Surya Suhas Kodali | AI/ML & Software Developer">
+  <meta property="og:description" content="Projects in machine learning, predictive analytics, RAG, and intelligent applications by Sri Surya Suhas Kodali.">
+  <meta property="og:url" content="https://srisu9.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Sri Surya Suhas Kodali | AI/ML & Software Developer">
+  <meta name="twitter:description" content="Explore projects in machine learning, predictive analytics, RAG, and software development.">
+  <title>Sri Surya Suhas Kodali | AI/ML & Software Developer</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sri Surya Suhas Kodali",
+    "url": "https://srisu9.github.io/",
+    "sameAs": ["https://github.com/srisu9"],
+    "description": "Computer Science student focused on artificial intelligence, machine learning, and software development.",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Manipal Institute of Technology"
+    },
+    "knowsAbout": ["Artificial Intelligence", "Machine Learning", "Python", "FastAPI", "Backend Development", "Retrieval-Augmented Generation"]
+  }
+  </script>
   <style>
-    :root{color-scheme:dark;--bg:#0b1020;--panel:#111a2e;--panel2:#151f36;--text:#edf2ff;--muted:#a7b2ca;--line:#26334e;--accent:#8b9cff;--accent2:#66e0c2;--max:1080px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1c2850 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
-    header{position:sticky;top:0;z-index:5;background:#0b1020df;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}
-    nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:750;letter-spacing:.02em}.brand span{color:var(--accent)}
-    .navlinks{display:flex;gap:24px;color:var(--muted);font-size:.92rem}.navlinks a:hover,.textlink:hover{color:var(--accent2)}
-    .hero{padding:104px 0 86px;display:grid;grid-template-columns:1.45fr .75fr;gap:50px;align-items:center;min-height:560px}
-    .eyebrow{color:var(--accent2);font-size:.82rem;text-transform:uppercase;letter-spacing:.17em;font-weight:700}
-    h1{font-size:clamp(2.8rem,6vw,5rem);line-height:1.04;letter-spacing:-.055em;margin:18px 0}.gradient{background:linear-gradient(100deg,#fff 15%,#a9b6ff 58%,#6be5c8);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .intro{max-width:650px;color:var(--muted);font-size:1.12rem}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border-radius:10px;font-weight:700;border:1px solid var(--line);transition:.2s}.primary{background:var(--accent);border-color:var(--accent);color:#0b1020}.btn:hover{transform:translateY(-2px);border-color:var(--accent2)}
-    .hero-card{background:linear-gradient(145deg,#182442,#10182b);border:1px solid #ffffff18;border-radius:22px;padding:26px;box-shadow:0 24px 70px #0005}
-    .orb{width:74px;height:74px;border-radius:22px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#0b1020;font-size:1.5rem;font-weight:900;margin-bottom:22px}
-    .hero-card h2{font-size:1.05rem;margin:0 0 6px}.hero-card p{margin:0;color:var(--muted);font-size:.93rem}
-    .quick{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.quick div{padding:13px;background:#ffffff08;border:1px solid #ffffff0c;border-radius:12px}.quick strong{display:block;font-size:.9rem}.quick small{color:var(--muted)}
-    section{padding:70px 0;border-top:1px solid #ffffff10}.section-head{margin-bottom:28px}.section-head h2{font-size:2rem;letter-spacing:-.035em;margin:4px 0}.section-head p{color:var(--muted);margin:0}
-    .about-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:24px}.panel,.project,.skill-group{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}.panel p{color:var(--muted);margin:0}.education h3{margin:0 0 5px}.education p{margin:0;color:var(--muted)}
-    .tags{display:flex;flex-wrap:wrap;gap:9px}.tag{font-size:.88rem;color:#dce4ff;background:#1b2844;border:1px solid #334362;padding:7px 11px;border-radius:999px}
-    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill-group h3{font-size:1rem;margin:0 0 14px}.skill-group .tags{gap:7px}.skill-group .tag{font-size:.8rem;padding:5px 9px}
-    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{display:flex;flex-direction:column;min-height:300px;background:linear-gradient(145deg,#131e34,#0f1729)}.project-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.project-index{color:var(--accent2);font-size:.8rem;font-weight:800;letter-spacing:.12em}.project h3{font-size:1.25rem;margin:18px 0 8px}.project p{color:var(--muted);margin:0 0 18px}.project .tags{margin-top:auto;padding-top:10px}.project-foot{display:flex;gap:18px;margin-top:20px;font-size:.9rem;color:var(--accent)}
+    :root{color-scheme:dark;--bg:#090e1b;--surface:#101a2d;--surface2:#14213a;--text:#f1f5ff;--muted:#a8b4cb;--line:#263651;--accent:#9aaaff;--mint:#70e3c5;--max:1120px;--radius:20px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:radial-gradient(ellipse at 78% -8%,#25335f 0,transparent 35%),radial-gradient(ellipse at 0% 48%,#122b35 0,transparent 28%),var(--bg);color:var(--text);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    ::selection{background:var(--mint);color:#08111d}
+    .wrap{width:min(var(--max),calc(100% - 44px));margin-inline:auto}
+    .skip-link{position:absolute;left:12px;top:-60px;background:var(--mint);color:#07111d;padding:10px 14px;border-radius:8px;z-index:20}
+    .skip-link:focus{top:12px}
+    .progress{position:fixed;inset:0 auto auto 0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--mint));z-index:20}
+    header{position:sticky;top:0;z-index:10;background:#090e1bdc;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-weight:850;letter-spacing:.02em;font-size:1.08rem}.brand span{color:var(--mint)}
+    .navlinks{display:flex;align-items:center;gap:25px;color:var(--muted);font-size:.92rem}
+    .navlinks a{transition:color .2s}.navlinks a:hover,.navlinks a.active{color:var(--mint)}
+    .nav-cta{border:1px solid #526284;padding:8px 13px;border-radius:10px;color:var(--text)!important}
+    .menu-toggle{display:none;background:transparent;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px 11px;cursor:pointer}
+    .hero{padding:104px 0 92px;display:grid;grid-template-columns:1.4fr .75fr;gap:64px;align-items:center;min-height:590px}
+    .eyebrow{color:var(--mint);font-size:.78rem;text-transform:uppercase;letter-spacing:.18em;font-weight:800}
+    h1{font-size:clamp(3rem,7vw,5.7rem);line-height:1.02;letter-spacing:-.065em;margin:20px 0}
+    .gradient{background:linear-gradient(100deg,#fff 12%,#b3beff 58%,#70e3c5);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .intro{max-width:660px;color:var(--muted);font-size:1.13rem}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:11px 17px;border-radius:11px;font-weight:750;border:1px solid var(--line);transition:transform .2s,border-color .2s,background .2s}
+    .btn:hover{transform:translateY(-3px);border-color:var(--mint)}
+    .primary{background:var(--accent);border-color:var(--accent);color:#091020}
+    .hero-card{position:relative;overflow:hidden;background:linear-gradient(145deg,#1a2948,#10182a 72%);border:1px solid #ffffff1b;border-radius:24px;padding:28px;box-shadow:0 28px 90px #0006}
+    .hero-card:before{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:#8b9cff18;filter:blur(12px);right:-70px;top:-80px}
+    .orb{width:76px;height:76px;border-radius:23px;background:linear-gradient(135deg,var(--accent),var(--mint));display:grid;place-items:center;color:#091020;font-size:1.55rem;font-weight:950;margin-bottom:24px;box-shadow:0 10px 35px #70e3c526}
+    .hero-card h2{font-size:1.08rem;margin:0 0 7px}.hero-card p{margin:0;color:var(--muted);font-size:.94rem}
+    .quick{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:24px}
+    .quick div{padding:13px;background:#ffffff08;border:1px solid #ffffff0c;border-radius:13px}
+    .quick strong{display:block;font-size:.9rem}.quick small{color:var(--muted)}
+    .availability{display:inline-flex;align-items:center;gap:8px;color:#c8f8e9;font-size:.82rem;margin-top:23px}
+    .dot{width:8px;height:8px;background:var(--mint);border-radius:50%;box-shadow:0 0 0 5px #70e3c51b}
+    section{padding:76px 0;border-top:1px solid #ffffff10}
+    .section-head{margin-bottom:30px}.section-head h2{font-size:clamp(1.8rem,4vw,2.35rem);letter-spacing:-.045em;margin:5px 0}.section-head p{color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:18px}
+    .panel,.project,.skill-group{background:linear-gradient(145deg,#121e33,#0f1728);border:1px solid var(--line);border-radius:var(--radius);padding:25px}
+    .panel p{color:var(--muted);margin:0}
+    .education h3{margin:8px 0 5px}.education p{margin:0;color:var(--muted)}
+    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .skill-group h3{font-size:.98rem;margin:0 0 14px}
+    .tags{display:flex;flex-wrap:wrap;gap:8px}
+    .tag{font-size:.84rem;color:#dce5ff;background:#1b2944;border:1px solid #344666;padding:6px 10px;border-radius:999px}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}
+    .project{display:flex;flex-direction:column;min-height:325px;transition:transform .25s,border-color .25s,box-shadow .25s}
+    .project:hover{transform:translateY(-5px);border-color:#7184bd;box-shadow:0 18px 45px #0003}
+    .project-top{display:flex;justify-content:space-between;gap:12px;align-items:center}
+    .project-index{color:var(--mint);font-size:.76rem;font-weight:850;letter-spacing:.13em}
+    .project-icon{width:38px;height:38px;border-radius:12px;background:#ffffff0b;display:grid;place-items:center;color:var(--mint);font-size:1.1rem}
+    .project h3{font-size:1.25rem;margin:18px 0 8px}.project p{color:var(--muted);margin:0 0 18px}
+    .project .tags{margin-top:auto;padding-top:12px}.project-foot{display:flex;gap:18px;margin-top:21px;font-size:.9rem;color:var(--accent)}
+    .textlink{transition:color .2s}.textlink:hover{color:var(--mint)}
     .cert{display:flex;align-items:center;justify-content:space-between;gap:20px}.cert p{color:var(--muted);margin:4px 0 0}
-    .contact{display:flex;align-items:center;justify-content:space-between;gap:24px;background:linear-gradient(120deg,#182442,#102a32);border:1px solid #ffffff18;border-radius:18px;padding:30px}.contact h2{margin:0 0 6px;font-size:1.7rem}.contact p{color:var(--muted);margin:0}.contact a{white-space:nowrap}
-    footer{padding:28px 0;color:var(--muted);font-size:.88rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-    @media(max-width:760px){.navlinks{gap:12px;font-size:.8rem}.hero{grid-template-columns:1fr;padding:76px 0 58px;gap:30px}.hero-card{max-width:480px}.about-grid,.skills-grid,.projects{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column}section{padding:54px 0}}
-    @media(max-width:480px){.wrap{width:min(var(--max),calc(100% - 28px))}.navlinks a:nth-child(2),.navlinks a:nth-child(3){display:none}nav{height:60px}.hero{padding-top:60px}.quick{grid-template-columns:1fr 1fr}}
+    .contact{display:flex;align-items:center;justify-content:space-between;gap:24px;background:linear-gradient(120deg,#1b2949,#102b33);border:1px solid #ffffff20;border-radius:22px;padding:34px}
+    .contact h2{margin:4px 0 6px;font-size:1.8rem}.contact p{color:var(--muted);margin:0}.contact a{white-space:nowrap}
+    footer{padding:30px 0;color:var(--muted);font-size:.88rem}
+    .footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .back-top{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border-radius:14px;border:1px solid #526284;background:#14213a;color:var(--text);font-size:1.15rem;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(10px);transition:.2s;z-index:8}
+    .back-top.visible{opacity:1;pointer-events:auto;transform:translateY(0)}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
+    .reveal.in-view{opacity:1;transform:translateY(0)}
+    a:focus-visible,button:focus-visible{outline:2px solid var(--mint);outline-offset:4px}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:78px 0 66px;gap:32px;min-height:auto}.hero-card{max-width:540px}.about-grid,.skills-grid,.projects{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column}section{padding:60px 0}}
+    @media(max-width:640px){.wrap{width:min(var(--max),calc(100% - 30px))}nav{height:64px}.menu-toggle{display:block}.navlinks{display:none;position:absolute;left:15px;right:15px;top:70px;padding:14px;background:#101a2df5;border:1px solid var(--line);border-radius:15px;box-shadow:0 18px 45px #0008;align-items:stretch;gap:4px}.navlinks.open{display:flex;flex-direction:column}.navlinks a{padding:10px 12px}.nav-cta{text-align:center}.hero{padding-top:64px}.intro{font-size:1.02rem}.quick{grid-template-columns:1fr 1fr}.panel,.project,.skill-group{padding:21px}.cert{align-items:flex-start;flex-direction:column}.contact{padding:25px}}
   </style>
 </head>
 <body>
-  <header><nav class="wrap" aria-label="Main navigation">
-    <a class="brand" href="#home">SS<span>.</span></a>
-    <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
-  </nav></header>
-  <main>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Sri Surya Suhas Kodali home">SS<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation">Menu ☰</button>
+      <div class="navlinks" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certifications">Learning</a><a class="nav-cta" href="#contact">Contact ↗</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
     <div class="wrap hero" id="home">
-      <div>
+      <div class="reveal">
         <div class="eyebrow">AI / ML · Software Development</div>
         <h1><span class="gradient">Sri Surya Suhas</span><br>Kodali</h1>
-        <p class="intro">Computer Science student at Manipal Institute of Technology, interested in machine learning, intelligent applications, and building software that turns ideas into useful tools.</p>
+        <p class="intro">Computer Science student at Manipal Institute of Technology, interested in machine learning, backend engineering, and building intelligent applications that solve practical problems.</p>
         <div class="actions">
-          <a class="btn primary" href="#projects">Explore projects ↗</a>
-          <a class="btn" href="https://github.com/srisu9" target="_blank" rel="noreferrer">GitHub profile ↗</a>
+          <a class="btn primary" href="#projects">Explore projects <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="https://github.com/srisu9" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <aside class="hero-card">
-        <div class="orb">AI</div>
-        <h2>Currently building and learning</h2>
-        <p>Machine learning systems, retrieval-augmented generation, and the software foundations behind reliable applications.</p>
+      <aside class="hero-card reveal" aria-label="Current focus">
+        <div class="orb" aria-hidden="true">AI</div>
+        <h2>Building, learning, and shipping</h2>
+        <p>Exploring machine learning systems, retrieval-augmented generation, backend APIs, and the engineering foundations behind reliable applications.</p>
         <div class="quick">
           <div><strong>Focus</strong><small>AI / ML</small></div>
           <div><strong>Based in</strong><small>India</small></div>
-          <div><strong>Education</strong><small>B.Tech CSE</small></div>
-          <div><strong>Code</strong><small>Python · C++</small></div>
+          <div><strong>Education</strong><small>B.Tech · CSE</small></div>
+          <div><strong>Languages</strong><small>Python · C++</small></div>
         </div>
+        <div class="availability"><span class="dot"></span> Open to learning and collaboration</div>
       </aside>
     </div>
 
     <section id="about"><div class="wrap">
-      <div class="section-head"><div class="eyebrow">A little about me</div><h2>About</h2><p>Curiosity-led engineering, with a focus on learning by building.</p></div>
+      <div class="section-head reveal"><div class="eyebrow">A little about me</div><h2>About</h2><p>Curiosity-led engineering, with a focus on learning by building.</p></div>
       <div class="about-grid">
-        <div class="panel"><p>I'm a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning. I enjoy understanding how models work, applying them to real-world datasets, and developing end-to-end applications around them. My recent work spans predictive analytics for Formula 1 and a research assistant for financial documents.</p></div>
-        <div class="panel education"><div class="eyebrow">Education</div><h3>Manipal Institute of Technology</h3><p>B.Tech — Computer Science and Engineering</p><p>Specialization: Artificial Intelligence &amp; Machine Learning</p><p>Manipal, India</p></div>
+        <div class="panel reveal"><p>I'm a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning. I enjoy understanding how models work, applying them to real-world datasets, and developing end-to-end applications around them. My project work spans predictive analytics for Formula 1 and a research assistant for financial documents.</p></div>
+        <div class="panel education reveal"><div class="eyebrow">Education</div><h3>Manipal Institute of Technology</h3><p>B.Tech — Computer Science and Engineering</p><p>Specialization: Artificial Intelligence &amp; Machine Learning</p><p>Manipal, India</p></div>
       </div>
     </div></section>
 
     <section id="skills"><div class="wrap">
-      <div class="section-head"><div class="eyebrow">What I work with</div><h2>Skills</h2><p>Tools and concepts used across coursework and projects.</p></div>
+      <div class="section-head reveal"><div class="eyebrow">What I work with</div><h2>Skills</h2><p>Tools and concepts used across coursework and projects.</p></div>
       <div class="skills-grid">
-        <div class="skill-group"><h3>Languages</h3><div class="tags"><span class="tag">Python</span><span class="tag">C++</span><span class="tag">Java</span><span class="tag">SQL</span></div></div>
-        <div class="skill-group"><h3>Machine Learning &amp; Data</h3><div class="tags"><span class="tag">NumPy</span><span class="tag">Pandas</span><span class="tag">Scikit-learn</span><span class="tag">XGBoost</span><span class="tag">SHAP</span><span class="tag">Matplotlib</span></div></div>
-        <div class="skill-group"><h3>Application Development</h3><div class="tags"><span class="tag">FastAPI</span><span class="tag">Streamlit</span><span class="tag">Plotly</span><span class="tag">SQLite</span></div></div>
-        <div class="skill-group"><h3>LLM &amp; Retrieval</h3><div class="tags"><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">FAISS</span><span class="tag">BM25</span><span class="tag">Hugging Face</span></div></div>
-        <div class="skill-group"><h3>Core Concepts</h3><div class="tags"><span class="tag">Data Structures</span><span class="tag">OOP</span><span class="tag">Operating Systems</span><span class="tag">Computer Networks</span><span class="tag">DBMS</span></div></div>
-        <div class="skill-group"><h3>Tools</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Docker</span><span class="tag">Jupyter</span></div></div>
+        <div class="skill-group reveal"><h3>Languages</h3><div class="tags"><span class="tag">Python</span><span class="tag">C++</span><span class="tag">Java</span><span class="tag">SQL</span></div></div>
+        <div class="skill-group reveal"><h3>Machine Learning &amp; Data</h3><div class="tags"><span class="tag">NumPy</span><span class="tag">Pandas</span><span class="tag">Scikit-learn</span><span class="tag">XGBoost</span><span class="tag">SHAP</span><span class="tag">Matplotlib</span></div></div>
+        <div class="skill-group reveal"><h3>Application Development</h3><div class="tags"><span class="tag">FastAPI</span><span class="tag">Streamlit</span><span class="tag">Plotly</span><span class="tag">SQLite</span></div></div>
+        <div class="skill-group reveal"><h3>LLM &amp; Retrieval</h3><div class="tags"><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">FAISS</span><span class="tag">BM25</span><span class="tag">Hugging Face</span></div></div>
+        <div class="skill-group reveal"><h3>Core Concepts</h3><div class="tags"><span class="tag">Data Structures</span><span class="tag">OOP</span><span class="tag">Operating Systems</span><span class="tag">Computer Networks</span><span class="tag">DBMS</span></div></div>
+        <div class="skill-group reveal"><h3>Tools</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Docker</span><span class="tag">Jupyter</span></div></div>
       </div>
     </div></section>
 
     <section id="projects"><div class="wrap">
-      <div class="section-head"><div class="eyebrow">Selected work</div><h2>Projects</h2><p>A couple of applications exploring predictive ML and retrieval-augmented research.</p></div>
+      <div class="section-head reveal"><div class="eyebrow">Selected work</div><h2>Projects</h2><p>Applications exploring predictive ML and retrieval-augmented research.</p></div>
       <div class="projects">
-        <article class="project">
-          <div class="project-top"><span class="project-index">01 / MACHINE LEARNING</span><span aria-hidden="true">↗</span></div>
+        <article class="project reveal">
+          <div class="project-top"><span class="project-index">01 / MACHINE LEARNING</span><span class="project-icon" aria-hidden="true">⌁</span></div>
           <h3>F1 Analytics &amp; Predictor</h3>
           <p>A Formula 1 analytics platform that predicts whether a driver will finish in the top 10. Combines historical race data, an XGBoost classifier, temporal walk-forward validation, and explainability with SHAP. Includes dashboards for grid prediction, driver comparison, historical replay, season projection, and model overview.</p>
           <div class="tags"><span class="tag">Python</span><span class="tag">XGBoost</span><span class="tag">Scikit-learn</span><span class="tag">FastF1</span><span class="tag">SHAP</span><span class="tag">Streamlit</span></div>
-          <div class="project-foot"><a class="textlink" href="https://github.com/srisu9/f1-analytics" target="_blank" rel="noreferrer">View source code ↗</a></div>
+          <div class="project-foot"><a class="textlink" href="https://github.com/srisu9/f1-analytics" target="_blank" rel="noopener noreferrer">View source code ↗</a></div>
         </article>
-        <article class="project">
-          <div class="project-top"><span class="project-index">02 / RAG &amp; AGENTIC AI</span><span aria-hidden="true">↗</span></div>
+        <article class="project reveal">
+          <div class="project-top"><span class="project-index">02 / RAG &amp; AGENTIC AI</span><span class="project-icon" aria-hidden="true">⌘</span></div>
           <h3>Finance Research Copilot</h3>
           <p>A research assistant for financial documents. Uses retrieval-augmented generation to query PDF reports, extract structured metrics, compare documents, and explore sentiment. Built with vector and keyword retrieval, a LangGraph agent workflow, and an API-backed dashboard.</p>
           <div class="tags"><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">FAISS</span><span class="tag">BM25</span><span class="tag">FastAPI</span><span class="tag">Streamlit</span></div>
-          <div class="project-foot"><a class="textlink" href="https://github.com/srisu9/finance_cp" target="_blank" rel="noreferrer">View source code ↗</a></div>
+          <div class="project-foot"><a class="textlink" href="https://github.com/srisu9/finance_cp" target="_blank" rel="noopener noreferrer">View source code ↗</a></div>
         </article>
       </div>
     </div></section>
 
     <section id="certifications"><div class="wrap">
-      <div class="section-head"><div class="eyebrow">Learning</div><h2>Certification</h2></div>
-      <div class="panel cert"><div><strong>Supervised Machine Learning: Regression and Classification</strong><p>Stanford University · Coursera · Instructor: Andrew Ng</p></div><span class="tag">Machine Learning</span></div>
+      <div class="section-head reveal"><div class="eyebrow">Continuous learning</div><h2>Certification</h2></div>
+      <div class="panel cert reveal"><div><strong>Supervised Machine Learning: Regression and Classification</strong><p>Stanford University · Coursera · Instructor: Andrew Ng</p></div><span class="tag">Machine Learning</span></div>
     </div></section>
 
     <section id="contact"><div class="wrap">
-      <div class="contact"><div><div class="eyebrow">Get in touch</div><h2>Let's connect.</h2><p>Interested in my work or want to collaborate? Find me on GitHub.</p></div><a class="btn primary" href="https://github.com/srisu9" target="_blank" rel="noreferrer">Visit GitHub ↗</a></div>
+      <div class="contact reveal"><div><div class="eyebrow">Get in touch</div><h2>Let's connect.</h2><p>Interested in my work or want to collaborate? Feel free to reach out through GitHub.</p></div><a class="btn primary" href="https://github.com/srisu9" target="_blank" rel="noopener noreferrer">Visit GitHub ↗</a></div>
     </div></section>
   </main>
-  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> Sri Surya Suhas Kodali</span><span>Designed and built with HTML &amp; CSS.</span></div></footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> Sri Surya Suhas Kodali</span><span>Designed and built with HTML, CSS &amp; JavaScript.</span></div></footer>
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <script>
+    const year = document.getElementById('year');
+    year.textContent = new Date().getFullYear();
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(open));
+      menuToggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+      menuToggle.textContent = open ? 'Close ×' : 'Menu ☰';
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.textContent = 'Menu ☰';
+    }));
+    const progress = document.getElementById('progress');
+    const backTop = document.getElementById('backTop');
+    const updateScrollUI = () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      progress.style.width = (max > 0 ? window.scrollY / max * 100 : 0) + '%';
+      backTop.classList.toggle('visible', window.scrollY > 500);
+    };
+    window.addEventListener('scroll', updateScrollUI, {passive:true});
+    updateScrollUI();
+    backTop.addEventListener('click', () => window.scrollTo({top:0,behavior:'smooth'}));
+    const revealItems = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in-view');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {threshold:0.12});
+      revealItems.forEach(item => observer.observe(item));
+    } else {
+      revealItems.forEach(item => item.classList.add('in-view'));
+    }
+    const sections = document.querySelectorAll('main section[id]');
+    const navAnchors = navLinks.querySelectorAll('a[href^="#"]');
+    if ('IntersectionObserver' in window) {
+      const sectionObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            navAnchors.forEach(anchor => anchor.classList.toggle('active', anchor.getAttribute('href') === '#' + entry.target.id));
+          }
+        });
+      }, {rootMargin:'-35% 0px -55% 0px'});
+      sections.forEach(section => sectionObserver.observe(section));
+    }
+  </script>
 </body>
 </html>
